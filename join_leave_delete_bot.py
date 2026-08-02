@@ -11,12 +11,16 @@ Run:
     python join_leave_delete_bot.py
 """
 
+import os
 import logging
 from telegram import Update
 from telegram.ext import Application, MessageHandler, ContextTypes, filters
 
 # ---- CONFIG ----
-BOT_TOKEN = "8546096599:AAGXwpalNsPgBbR87CH-ATT5vHrGln6FExk"  # @BotFather se token yaha daalo
+BOT_TOKEN = os.environ.get("BOT_TOKEN")  # Coolify me env var se set karo
+
+if not BOT_TOKEN:
+    raise RuntimeError("BOT_TOKEN environment variable set nahi hai!")
 
 logging.basicConfig(
     format="%(asctime)s - %(name)s - %(levelname)s - %(message)s",
