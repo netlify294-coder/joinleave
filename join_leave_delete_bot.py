@@ -16,7 +16,7 @@ from telegram import Update
 from telegram.ext import Application, MessageHandler, ContextTypes, filters
 
 # ---- CONFIG ----
-BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"  # @BotFather se token yaha daalo
+BOT_TOKEN = "8546096599:AAGXwpalNsPgBbR87CH-ATT5vHrGln6FExk"  # @BotFather se token yaha daalo
 
 logging.basicConfig(
     format="%(asctime)s - %(name)s - %(levelname)s - %(message)s",
